@@ -7,7 +7,18 @@ Both projects demonstrate **live filtering features** commonly used in modern we
 
 ## Project Overview
 
-### 1. Number & Name Search
+### 1. User Card Search
+
+- Real-time search functionality on a list of user cards.
+- As you type in the search bar, only the matching cards remain visible.
+
+**Screenshot**
+
+![User Card Search](User-card-search/Card-Project-Screenshot.jpeg)
+
+---
+
+### 2. Number & Name Search
 
 - Real-time search using **either a number or a name**.
 - Works like the phone dialer: as you type digits or letters, matching entries are shown instantly.
@@ -16,17 +27,6 @@ Both projects demonstrate **live filtering features** commonly used in modern we
 **Screenshot**
 
 ![Number & Name Search](number-name-search/Project-Screenshot.jpeg)
-
----
-
-### 2. User Card Search
-
-- Real-time search functionality on a list of user cards.
-- As you type in the search bar, only the matching cards remain visible.
-
-**Screenshot**
-
-![User Card Search](User-card-search\Card-Project-Screenshot.jpeg)
 
 ---
 
